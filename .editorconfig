@@ -14,6 +14,9 @@ indent_size = 2
 
 # Xml config files
 [*.{props,targets,config,nuspec}]
+
+faz um quadradinho 
+
 indent_size = 2
 
 [*.json]
